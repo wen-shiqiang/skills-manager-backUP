@@ -21,6 +21,7 @@
     "gemini_cli": false,
     "github_copilot": false,
     "goose": false,
+    "grok": true,
     "hermes": false,
     "iflow": false,
     "junie": false,
