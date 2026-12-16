@@ -8,7 +8,7 @@
     "claude_code": true,
     "codex": true,
     "cursor": true,
-    "grok": true,
+    "grok": false,
     "qoder": true,
     "trae": true,
     "trae_cn": true,
