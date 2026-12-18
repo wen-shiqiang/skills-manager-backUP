@@ -15,7 +15,7 @@
     "continue": false,
     "cortex": false,
     "crush": false,
-    "cursor": true,
+    "cursor": false,
     "deepseek_harness": true,
     "droid": false,
     "gemini_cli": false,

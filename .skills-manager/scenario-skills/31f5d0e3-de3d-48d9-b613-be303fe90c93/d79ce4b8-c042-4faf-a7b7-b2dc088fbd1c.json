@@ -7,7 +7,7 @@
     "antigravity": true,
     "claude_code": true,
     "codex": true,
-    "cursor": true,
+    "cursor": false,
     "grok": true,
     "qoder": true,
     "trae": true,
