@@ -9,6 +9,7 @@
     "type": "git",
     "ref": "https://github.com/safishamsi/graphify",
     "subpath": "graphify",
-    "branch": null
+    "branch": null,
+    "revision": "eb02e19fdc098cae53fec3b65788902c29dd61a1"
   }
 }

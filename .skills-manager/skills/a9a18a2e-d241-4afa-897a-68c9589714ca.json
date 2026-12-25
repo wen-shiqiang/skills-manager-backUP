@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "jpcaparas/skills/zoom-out",
     "subpath": "skills\\engineering\\zoom-out",
-    "branch": null
+    "branch": null,
+    "revision": "7fadd00f0513d81da7ba2e7abd232f3d7fd571d3"
   }
 }

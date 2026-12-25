@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "obra/superpowers/verification-before-completion",
     "subpath": "skills\\verification-before-completion",
-    "branch": null
+    "branch": null,
+    "revision": "522986dabe61efd8bee711a6ffe30df679cf6195"
   }
 }

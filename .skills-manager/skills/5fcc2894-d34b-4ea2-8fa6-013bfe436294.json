@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "wshobson/agents/e2e-testing-patterns",
     "subpath": "plugins\\developer-essentials\\skills\\e2e-testing-patterns",
-    "branch": null
+    "branch": null,
+    "revision": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
   }
 }

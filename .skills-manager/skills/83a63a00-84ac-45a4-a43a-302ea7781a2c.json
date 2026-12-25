@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "proffesor-for-testing/agentic-qe/test-data-management",
     "subpath": ".claude\\skills\\test-data-management",
-    "branch": null
+    "branch": null,
+    "revision": "bda532d369b7b47287b156de83b3fcfc2343f4a9"
   }
 }

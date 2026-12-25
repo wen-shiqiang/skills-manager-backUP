@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "vercel-labs/skills/find-skills",
     "subpath": "skills\\find-skills",
-    "branch": null
+    "branch": null,
+    "revision": "97dc068369c333513f644050f39315cb745d73d4"
   }
 }
