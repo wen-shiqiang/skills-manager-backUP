@@ -8,8 +8,8 @@
   "source": {
     "type": "skillssh",
     "ref": "pbakaus/impeccable/impeccable",
-    "subpath": ".agents\\skills\\impeccable",
+    "subpath": ".agents/skills/impeccable",
     "branch": null,
-    "revision": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca"
+    "revision": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a"
   }
 }

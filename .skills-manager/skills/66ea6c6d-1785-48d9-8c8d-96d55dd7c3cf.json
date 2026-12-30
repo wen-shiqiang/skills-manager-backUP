@@ -8,8 +8,8 @@
   "source": {
     "type": "git",
     "ref": "https://github.com/mattpocock/skills.git",
-    "subpath": "skills\\engineering\\domain-modeling",
+    "subpath": "skills/engineering/domain-modeling",
     "branch": null,
-    "revision": "61703f8f71d668e40369940cc95e0d758d02e67b"
+    "revision": "558baad362af1352fb24c7998d758ba15ed8d581"
   }
 }
